@@ -37,32 +37,32 @@ from playwright.sync_api import sync_playwright, TimeoutError as PlaywrightTimeo
 # ============================================================================
 
 # --- Route -----------------------------------------------------------------
-ORIGIN = "JFK"            # IATA airport code you fly FROM
-DESTINATION = "LHR"       # IATA airport code you fly TO
+ORIGIN = "TLV"            # IATA airport code you fly FROM
+DESTINATION = "ATH"       # IATA airport code you fly TO
 
 # --- Dates (YYYY-MM-DD) ----------------------------------------------------
-DEPART_DATE = "2026-07-15"   # outbound date
-RETURN_DATE = "2026-07-22"   # return date
+DEPART_DATE = "2026-07-31"   # outbound date
+RETURN_DATE = "2026-08-09"   # return date
 
 # --- Stops -----------------------------------------------------------------
 # 0 = nonstop only, 1 = up to 1 stop, 2 = up to 2 stops, etc.
-MAX_STOPS = 1
+MAX_STOPS = 0
 
 # --- Outgoing (outbound flight) time windows -------------------------------
 # 24-hour "HH:MM" strings, or None to not restrict that bound.
-OUTBOUND_EARLIEST_DEPARTURE = "08:00"   # don't leave before this
-OUTBOUND_LATEST_DEPARTURE = "20:00"     # don't leave after this
-OUTBOUND_EARLIEST_ARRIVAL = None        # don't arrive before this
-OUTBOUND_LATEST_ARRIVAL = None          # don't arrive after this
+OUTBOUND_EARLIEST_DEPARTURE = None   # don't leave before this
+OUTBOUND_LATEST_DEPARTURE = None     # don't leave after this
+OUTBOUND_EARLIEST_ARRIVAL = "05:00"        # don't arrive before this
+OUTBOUND_LATEST_ARRIVAL = "14:00"          # don't arrive after this
 
 # --- Incoming (return flight) time windows ---------------------------------
-RETURN_EARLIEST_DEPARTURE = "10:00"
-RETURN_LATEST_DEPARTURE = "22:00"
+RETURN_EARLIEST_DEPARTURE = "16:00"
+RETURN_LATEST_DEPARTURE = "23:00"
 RETURN_EARLIEST_ARRIVAL = None
 RETURN_LATEST_ARRIVAL = None
 
 # --- Price -----------------------------------------------------------------
-TARGET_PRICE = 650        # email me only if total price <= this (in CURRENCY)
+TARGET_PRICE = 500        # email me only if total price <= this (in CURRENCY)
 CURRENCY = "USD"          # currency code Google should price in
 
 # --- Behavior --------------------------------------------------------------
