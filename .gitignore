@@ -1,0 +1,23 @@
+# Secrets
+.env
+
+# Virtualenv (this project's venv lives in the project root)
+Lib/
+Scripts/
+Include/
+pyvenv.cfg
+bin/
+share/
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# PyCharm
+.idea/
+
+# Playwright
+test-results/
+playwright-report/
